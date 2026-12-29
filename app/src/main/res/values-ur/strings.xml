@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">روم جینی</string>
+    <string name="tagline">اے آئی کے ساتھ اپنے کمرے کو نیا بنائیں</string>
+    <string name="btn_login">لاگ اِن</string>
+    <string name="btn_register">رجسٹر</string>
+    <string name="hint_password">پاس ورڈ</string>
+    <string name="dashboard_title">آج کیا ڈیزائن کریں؟</string>
+</resources>

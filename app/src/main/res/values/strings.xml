@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DECORA</string>
+    <string name="tagline">Redesign your room with AI</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_username_email">Email or username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_new_password">New password</string>
+    <string name="btn_login">Login</string>
+    <string name="link_login">Already have an account? Login</string>
+    <string name="err_name_short">Name must be at least 3 characters</string>
+    <string name="err_email_exists">This email is already registered</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_send_reset">Send Reset Link</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="btn_logout">Logout</string>
+    <string name="link_forgot">Forgot Password?</string>
+    <string name="link_register">Don\'t have an account? Register</string>
+    <string name="register_title">Create Account</string>
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_desc">Enter your email and we\'ll send you a recovery link.</string>
+    <string name="reset_title">Set New Password</string>
+    <string name="err_email_not_found">No account found with this email</string>
+    <string name="link_back_login">Back to Login</string>
+    <string name="greeting">Hello, %1$s 👋</string>
+    <string name="msg_coming_soon">Coming soon</string>
+    <string name="msg_logged_out">You have been logged out</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Validation -->
+    <string name="err_required">This field is required</string>
+    <string name="err_email">Enter a valid email address</string>
+    <string name="err_password_length">Password must be at least 6 characters</string>
+    <string name="err_password_match">Passwords do not match</string>
+    <string name="err_invalid_login">Invalid email or password</string>
+
+    <!-- Messages -->
+    <string name="msg_login_success">Login successful</string>
+    <string name="msg_register_success">Account created! Please log in.</string>
+    <string name="msg_reset_sent">Recovery link sent (simulated)</string>
+    <string name="msg_password_changed">Password changed successfully</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">What shall we design?</string>
+    <string name="module_capture">Capture Room</string>
+    <string name="module_upload">Upload Photo</string>
+    <string name="module_prompt">Theme Prompt</string>
+    <string name="module_designs">My Designs</string>
+    <string name="module_inspiration">Inspiration</string>
+    <string name="module_profile">Profile</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+</resources>
