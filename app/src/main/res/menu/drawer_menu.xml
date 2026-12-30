@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+        <item android:id="@+id/nav_create"
+            android:icon="@drawable/ic_camera"
+            android:title="@string/nav_create" />
+        <item android:id="@+id/nav_designs"
+            android:icon="@drawable/ic_designs"
+            android:title="@string/module_designs" />
+        <item android:id="@+id/nav_inspiration"
+            android:icon="@drawable/ic_inspiration"
+            android:title="@string/module_inspiration" />
+    </group>
+
+    <item android:title="@string/nav_account">
+        <menu>
+            <item android:id="@+id/nav_profile"
+                android:icon="@drawable/ic_profile"
+                android:title="@string/module_profile" />
+            <item android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/btn_logout" />
+        </menu>
+    </item>
+</menu>

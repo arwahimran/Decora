@@ -31,6 +31,11 @@
     <string name="msg_coming_soon">Coming soon</string>
     <string name="msg_logged_out">You have been logged out</string>
     <string name="btn_back">Back</string>
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create Design</string>
+    <string name="nav_account">Account</string>
 
     <!-- Validation -->
     <string name="err_required">This field is required</string>
@@ -58,4 +63,80 @@
     <string name="profile_title">My Profile</string>
     <string name="label_name">Name</string>
     <string name="label_email">Email</string>
+    <string name="photo_hint">Add a photo of your room</string>
+    <string name="btn_camera">Camera</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="hint_prompt">Describe your dream theme (colors, furniture, lighting…)</string>
+    <string name="label_style">Design style</string>
+    <string name="btn_generate">Generate Design</string>
+    <string name="msg_generating">AI is redesigning your room…</string>
+    <string name="label_before">Original</string>
+    <string name="label_after">AI Design</string>
+    <string name="result_title">Your redesign</string>
+    <string name="result_note">Simulated AI preview. A real AI service can be plugged in through AiService.</string>
+    <string name="btn_save_design">Save Design</string>
+    <string name="btn_save_device">Save to Device</string>
+    <string name="btn_saved">Saved ✓</string>
+    <string name="err_no_photo">Please add a room photo first</string>
+    <string name="err_prompt">Describe your theme in at least 5 characters</string>
+    <string name="msg_design_saved">Design saved to My Designs</string>
+    <string name="msg_saved_device">Saved to %1$s</string>
+    <string name="msg_photo_error">Could not load that photo</string>
+    <string name="msg_no_camera">No camera app available</string>
+
+    <string-array name="design_styles">
+        <item>Modern</item>
+        <item>Scandinavian</item>
+        <item>Boho</item>
+        <item>Industrial</item>
+        <item>Luxury</item>
+        <item>Minimalist</item>
+    </string-array>
+    <string name="tab_all">All</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_inspiration">Inspiration</string>
+    <string name="empty_designs">No designs yet.\nCreate your first one from the menu!</string>
+    <string name="empty_favorites">No favorites yet.\nTap the star on a design to add it.</string>
+    <string name="label_sample">Sample design</string>
+    <string name="btn_close">Close</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_more">More options</string>
+    <string name="msg_menu_next">Menu coming in the next round</string>
+    <string name="msg_style_selected">%1$s style selected</string>
+
+    <string-array name="style_descriptions">
+        <item>Clean lines, neutral tones, sleek finishes</item>
+        <item>Light woods, white walls, cozy textiles</item>
+        <item>Warm earthy colors, rattan, layered patterns</item>
+        <item>Exposed brick, metal accents, raw concrete</item>
+        <item>Rich gold tones, velvet, statement lighting</item>
+        <item>Open space, calm colors, only the essentials</item>
+    </string-array>
+    <!-- Options menu -->
+    <string name="menu_new_design">New Design</string>
+    <string name="menu_about">About Decora</string>
+    <string name="about_message">Decora is an AI-powered interior design app. Add a photo of your room, describe your theme and preview a redesign.\n\nVersion 1.0\nAI results are simulated in this version.</string>
+
+    <!-- Context / popup menus -->
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_view">View details</string>
+    <string name="action_add_fav">Add to favorites</string>
+    <string name="action_remove_fav">Remove from favorites</string>
+    <string name="action_share">Share</string>
+
+    <!-- Dialogs and messages -->
+    <string name="dialog_rename_title">Rename design</string>
+    <string name="hint_design_title">Design title</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="delete_title">Delete design?</string>
+    <string name="delete_message">\"%1$s\" will be permanently deleted.</string>
+    <string name="msg_renamed">Design renamed</string>
+    <string name="msg_deleted">Design deleted</string>
+    <string name="msg_fav_added">Added to favorites</string>
+    <string name="msg_fav_removed">Removed from favorites</string>
+    <string name="msg_no_image">This sample design has no image</string>
+    <string name="share_chooser">Share design via</string>
+    <string name="share_text">%1$s (%2$s style). Made with Decora.</string>
 </resources>
