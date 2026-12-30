@@ -29,6 +29,8 @@ public class DashboardActivity extends AppCompatActivity
     private NavigationView navView;
     private MaterialToolbar toolbar;
     private String name, email;
+    private ActionBarDrawerToggle toggle;
+    private int currentSectionId = R.id.nav_home;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -49,10 +51,11 @@ public class DashboardActivity extends AppCompatActivity
         drawerLayout = findViewById(R.id.drawerLayout);
         navView = findViewById(R.id.navView);
 
-        ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(this, drawerLayout, toolbar,
+         toggle = new ActionBarDrawerToggle(this, drawerLayout, toolbar,
                 R.string.drawer_open, R.string.drawer_close);
         drawerLayout.addDrawerListener(toggle);
         toggle.syncState();
+        toggle.setToolbarNavigationClickListener(v -> openSection(R.id.nav_home));
 
         navView.setNavigationItemSelectedListener(this);
 
@@ -60,15 +63,16 @@ public class DashboardActivity extends AppCompatActivity
         ((TextView) header.findViewById(R.id.tvNavName)).setText(name);
         ((TextView) header.findViewById(R.id.tvNavEmail)).setText(email);
 
-        // Close the drawer first when Back is pressed
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
             public void handleOnBackPressed() {
                 if (drawerLayout.isDrawerOpen(GravityCompat.START)) {
                     drawerLayout.closeDrawer(GravityCompat.START);
+                } else if (currentSectionId != R.id.nav_home) {
+                    openSection(R.id.nav_home);       // go back to Home first
                 } else {
                     setEnabled(false);
-                    getOnBackPressedDispatcher().onBackPressed();
+                    getOnBackPressedDispatcher().onBackPressed();   // exit the app
                 }
             }
         });
@@ -84,6 +88,12 @@ public class DashboardActivity extends AppCompatActivity
         loadSection(menuId);
     }
 
+    private void updateToolbarIcon(int sectionId) {
+        currentSectionId = sectionId;
+        // true = hamburger icon (Home), false = back arrow (other pages)
+        toggle.setDrawerIndicatorEnabled(sectionId == R.id.nav_home);
+    }
+
     // ---------- OPTIONS MENU (toolbar) ----------
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
@@ -91,20 +101,15 @@ public class DashboardActivity extends AppCompatActivity
         return true;
     }
 
+
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
         int id = item.getItemId();
         if (id == R.id.action_new_design) {
             openSection(R.id.nav_create);
             return true;
-        } else if (id == R.id.action_profile) {
-            openProfile();
-            return true;
         } else if (id == R.id.action_about) {
             showAbout();
-            return true;
-        } else if (id == R.id.action_logout) {
-            logout();
             return true;
         }
         return super.onOptionsItemSelected(item);
@@ -121,6 +126,7 @@ public class DashboardActivity extends AppCompatActivity
     public void openCreateWithStyle(String style) {
         navView.setCheckedItem(R.id.nav_create);
         toolbar.setTitle(R.string.nav_create);
+        updateToolbarIcon(R.id.nav_create);
         getSupportFragmentManager().beginTransaction()
                 .replace(R.id.fragmentContainer, CreateDesignFragment.newInstance(style))
                 .commit();
@@ -144,6 +150,7 @@ public class DashboardActivity extends AppCompatActivity
             fragment = DesignsFragment.newInstance(2);
         }
         toolbar.setTitle(title);
+        updateToolbarIcon(id);
         getSupportFragmentManager().beginTransaction()
                 .replace(R.id.fragmentContainer, fragment)
                 .commit();
@@ -157,6 +164,7 @@ public class DashboardActivity extends AppCompatActivity
     }
 
     private void logout() {
+        new SessionManager(this).logout();
         Toast.makeText(this, R.string.msg_logged_out, Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, LoginActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);

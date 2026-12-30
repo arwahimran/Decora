@@ -28,6 +28,7 @@ public class ProfileActivity extends AppCompatActivity {
     }
 
     private void logout() {
+        new SessionManager(this).logout();
         Toast.makeText(this, R.string.msg_logged_out, Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, LoginActivity.class);
         // Clear the whole back stack so Back can't return to the Dashboard

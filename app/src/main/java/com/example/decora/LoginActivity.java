@@ -83,6 +83,7 @@ public class LoginActivity extends AppCompatActivity {
             Intent intent = new Intent(this, DashboardActivity.class);
             intent.putExtra("name", loggedName);
             intent.putExtra("email", loggedEmail);
+            new SessionManager(this).login(loggedName, loggedEmail);
             startActivity(intent);
             finish();
         } else {

@@ -6,20 +6,11 @@
         android:id="@+id/action_new_design"
         android:icon="@drawable/ic_add"
         android:title="@string/menu_new_design"
-        app:showAsAction="ifRoom" />
-
-    <item
-        android:id="@+id/action_profile"
-        android:title="@string/module_profile"
-        app:showAsAction="never" />
+        app:showAsAction="always" />
 
     <item
         android:id="@+id/action_about"
+        android:icon="@drawable/ic_info"
         android:title="@string/menu_about"
-        app:showAsAction="never" />
-
-    <item
-        android:id="@+id/action_logout"
-        android:title="@string/btn_logout"
-        app:showAsAction="never" />
+        app:showAsAction="always" />
 </menu>
